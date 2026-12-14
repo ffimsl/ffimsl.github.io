@@ -1,0 +1,14 @@
+# Geofeed (RFC 8805) - Foerderverein Freie Infrastruktur e.V. - AS209894
+# prefix,country,region,city,postal_code
+#
+# IPv4 - 217.70.1.0/24
+# 217.70.1.128/28 (ber-a) + 217.70.1.144/28 (ber-b)
+217.70.1.128/27,DE,DE-BE,Berlin,
+# 217.70.1.160/28 (fra-a) + 217.70.1.176/28 (fra-b)
+217.70.1.160/27,DE,DE-HE,Frankfurt am Main,
+#
+# IPv6 - 2a14:440::/29
+# 2a14:440:1100::/40 (ber-a) + 2a14:440:1200::/40 (ber-b)
+2a14:440:1000::/36,DE,DE-BE,Berlin,
+# 2a14:440:2100::/40 (fra-a) + 2a14:440:2200::/40 (fra-b)
+2a14:440:2000::/36,DE,DE-HE,Frankfurt am Main,
